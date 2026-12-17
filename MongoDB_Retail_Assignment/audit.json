@@ -1,0 +1,48 @@
+{
+  "before": {
+    "duplicates": 20,
+    "missing": 10,
+    "types": 10,
+    "dates": 10,
+    "categories": 10,
+    "ranges": 10,
+    "references": 10
+  },
+  "after": {
+    "duplicates": 0,
+    "missing": 0,
+    "types": 0,
+    "dates": 0,
+    "categories": 0,
+    "ranges": 0,
+    "references": 0
+  },
+  "delivered": 4083,
+  "high_value": 8629,
+  "revenue": 79526584,
+  "sample": {
+    "order_id": "O00001",
+    "order_date": "2025-03-17",
+    "items": [
+      {
+        "product_id": "P0175",
+        "quantity": 2,
+        "unit_price": 3751
+      },
+      {
+        "product_id": "P0368",
+        "quantity": 3,
+        "unit_price": 2328
+      }
+    ],
+    "total": 14486,
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "delivery": {
+      "status": "Delivered"
+    },
+    "customer_id": "C0045"
+  }
+}
